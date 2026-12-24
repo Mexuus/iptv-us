@@ -1093,9 +1093,6 @@ https://tvsen5.aynaott.com/discoveryfamily/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryFamilyMiddleEast.us" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/43/Discovery_Family_%E2%80%93_2024_alternate.svg/revision/latest?cb=20241004210057" group-title="Entertainment",Discovery Family Middle East (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124.0 Safari/537.36
 http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryScience.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png" group-title="Science",Discovery Science (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124.0 Safari/537.36
-http://edge02.cdn.omxx.net/live/en/us/unit/science/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryTurbo.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Discovery_Turbo_2025.svg/1920px-Discovery_Turbo_2025.svg.png" group-title="Auto",Discovery Turbo (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124.0 Safari/537.36
 https://amg00136-wbd-amg00136c57-vizio-us-8927.playouts.now.amagi.tv/playlist.m3u8
